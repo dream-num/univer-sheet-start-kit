@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UMD Preset Sheets Collaboration</title>
+
+    <script
+      src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://unpkg.com/rxjs@7.8.1/dist/bundles/rxjs.umd.min.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="/node_modules/@univerjs/presets/lib/umd/index.js"></script>
+
+    <script src="/node_modules/@univerjs/preset-sheets-core/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-core/lib/umd/locales/en-US.js"></script>
+    <link rel="stylesheet" href="/node_modules/@univerjs/preset-sheets-core/lib/index.css" />
+
+    <script src="/node_modules/@univerjs/preset-sheets-drawing/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-drawing/lib/umd/locales/en-US.js"></script>
+    <link rel="stylesheet" href="/node_modules/@univerjs/preset-sheets-drawing/lib/index.css" />
+
+    <script src="/node_modules/@univerjs/preset-sheets-conditional-formatting/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-conditional-formatting/lib/umd/locales/en-US.js"></script>
+    <link
+      rel="stylesheet"
+      href="/node_modules/@univerjs/preset-sheets-conditional-formatting/lib/index.css"
+    />
+
+    <script src="/node_modules/@univerjs/preset-sheets-data-validation/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-data-validation/lib/umd/locales/en-US.js"></script>
+    <link
+      rel="stylesheet"
+      href="/node_modules/@univerjs/preset-sheets-data-validation/lib/index.css"
+    />
+
+    <script src="/node_modules/@univerjs/preset-sheets-filter/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-filter/lib/umd/locales/en-US.js"></script>
+    <link rel="stylesheet" href="/node_modules/@univerjs/preset-sheets-filter/lib/index.css" />
+
+    <script src="/node_modules/@univerjs/preset-sheets-find-replace/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-find-replace/lib/umd/locales/en-US.js"></script>
+    <link
+      rel="stylesheet"
+      href="/node_modules/@univerjs/preset-sheets-find-replace/lib/index.css"
+    />
+
+    <script src="/node_modules/@univerjs/preset-sheets-hyper-link/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-hyper-link/lib/umd/locales/en-US.js"></script>
+    <link rel="stylesheet" href="/node_modules/@univerjs/preset-sheets-hyper-link/lib/index.css" />
+
+    <script src="/node_modules/@univerjs/preset-sheets-note/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-note/lib/umd/locales/en-US.js"></script>
+    <link rel="stylesheet" href="/node_modules/@univerjs/preset-sheets-note/lib/index.css" />
+
+    <script src="/node_modules/@univerjs/preset-sheets-sort/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-sort/lib/umd/locales/en-US.js"></script>
+    <link rel="stylesheet" href="/node_modules/@univerjs/preset-sheets-sort/lib/index.css" />
+
+    <script src="/node_modules/@univerjs/preset-sheets-table/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-table/lib/umd/locales/en-US.js"></script>
+    <link rel="stylesheet" href="/node_modules/@univerjs/preset-sheets-table/lib/index.css" />
+
+    <script src="/node_modules/@univerjs/preset-sheets-thread-comment/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-thread-comment/lib/umd/locales/en-US.js"></script>
+    <link
+      rel="stylesheet"
+      href="/node_modules/@univerjs/preset-sheets-thread-comment/lib/index.css"
+    />
+
+    <script src="/node_modules/@univerjs/preset-sheets-advanced/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-advanced/lib/umd/locales/en-US.js"></script>
+    <link rel="stylesheet" href="/node_modules/@univerjs/preset-sheets-advanced/lib/index.css" />
+
+    <script src="/node_modules/@univerjs/preset-sheets-collaboration/lib/umd/index.js"></script>
+    <script src="/node_modules/@univerjs/preset-sheets-collaboration/lib/umd/locales/en-US.js"></script>
+    <link
+      rel="stylesheet"
+      href="/node_modules/@univerjs/preset-sheets-collaboration/lib/index.css"
+    />
+
+    <style>
+      html,
+      body,
+      #app {
+        margin: 0;
+        padding: 0;
+        width: 100vw;
+        height: 100vh;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <script>
+      const { createUniver, defaultTheme } = UniverPresets;
+      const { LocaleType, LogLevel, UniverInstanceType, mergeLocales } = UniverCore;
+      const { UniverSheetsCorePreset } = UniverPresetSheetsCore;
+      const { UniverSheetsDrawingPreset } = UniverPresetSheetsDrawing;
+      const { UniverSheetsConditionalFormattingPreset } = UniverPresetSheetsConditionalFormatting;
+      const { UniverSheetsDataValidationPreset } = UniverPresetSheetsDataValidation;
+      const { UniverSheetsFilterPreset } = UniverPresetSheetsFilter;
+      const { UniverSheetsFindReplacePreset } = UniverPresetSheetsFindReplace;
+      const { UniverSheetsHyperLinkPreset } = UniverPresetSheetsHyperLink;
+      const { UniverSheetsNotePreset } = UniverPresetSheetsNote;
+      const { UniverSheetsSortPreset } = UniverPresetSheetsSort;
+      const { UniverSheetsTablePreset } = UniverPresetSheetsTable;
+      const { UniverSheetsThreadCommentPreset } = UniverPresetSheetsThreadComment;
+      const { UniverSheetsAdvancedPreset } = UniverPresetSheetsAdvanced;
+      const { UniverSheetsCollaborationPreset } = UniverPresetSheetsCollaboration;
+
+      const { univer, univerAPI } = createUniver({
+        locale: LocaleType.EN_US,
+        locales: {
+          enUS: mergeLocales(
+            UniverPresetSheetsCoreEnUS,
+            UniverPresetSheetsDrawingEnUS,
+            UniverPresetSheetsConditionalFormattingEnUS,
+            UniverPresetSheetsDataValidationEnUS,
+            UniverPresetSheetsFilterEnUS,
+            UniverPresetSheetsFindReplaceEnUS,
+            UniverPresetSheetsHyperLinkEnUS,
+            UniverPresetSheetsNoteEnUS,
+            UniverPresetSheetsSortEnUS,
+            UniverPresetSheetsTableEnUS,
+            UniverPresetSheetsThreadCommentEnUS,
+            UniverPresetSheetsAdvancedEnUS,
+            UniverPresetSheetsCollaborationEnUS,
+          ),
+        },
+        collaboration: true,
+        logLevel: LogLevel.VERBOSE,
+        theme: defaultTheme,
+        presets: [
+          UniverSheetsCorePreset({
+            container: "app",
+          }),
+          UniverSheetsDrawingPreset({
+            collaboration: true,
+          }),
+          UniverSheetsConditionalFormattingPreset(),
+          UniverSheetsDataValidationPreset(),
+          UniverSheetsFilterPreset({
+            enableSyncSwitch: true,
+          }),
+          UniverSheetsFindReplacePreset(),
+          UniverSheetsHyperLinkPreset(),
+          UniverSheetsNotePreset(),
+          UniverSheetsSortPreset(),
+          UniverSheetsTablePreset(),
+          UniverSheetsThreadCommentPreset(),
+          UniverSheetsAdvancedPreset({
+            license: "",
+            useWorker: false,
+          }),
+          UniverSheetsCollaborationPreset(),
+        ],
+      });
+
+      window.univer = univer;
+      window.univerAPI = univerAPI;
+
+      const url = new URL(window.location.href);
+      const unit = url.searchParams.get("unit");
+      if (!unit) {
+        fetch("/universer-api/snapshot/2/unit/-/create", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            type: UniverInstanceType.UNIVER_SHEET,
+            name: "New Sheet By Univer",
+            creator: "user",
+          }),
+        })
+          .then((response) => {
+            if (!response.ok) {
+              throw new Error("Failed to create new sheet");
+            }
+
+            return response.json();
+          })
+          .then((data) => {
+            if (!data.unitID) {
+              throw new Error("create unit failed");
+            }
+
+            url.searchParams.set("unit", data.unitID);
+            url.searchParams.set("type", String(UniverInstanceType.UNIVER_SHEET));
+            window.location.href = url.toString();
+          })
+          .catch((error) => {
+            console.error(error);
+          });
+      }
+    </script>
+  </body>
+</html>
