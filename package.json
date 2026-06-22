@@ -28,7 +28,9 @@
     "@univerjs/preset-sheets-thread-comment": "0.25.0-insiders.20260622-8734e15",
     "@univerjs/presets": "0.25.0-insiders.20260622-8734e15",
     "@univerjs/sheets-crosshair-highlight": "0.25.0-insiders.20260622-8734e15",
-    "@univerjs/watermark": "0.25.0-insiders.20260622-8734e15"
+    "@univerjs/watermark": "0.25.0-insiders.20260622-8734e15",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
   },
   "devDependencies": {
     "@antfu/eslint-config": "4.14.1",
