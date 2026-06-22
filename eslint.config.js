@@ -1,4 +1,4 @@
-import antfu from '@antfu/eslint-config'
+import antfu from "@antfu/eslint-config";
 
 export default antfu({
   yaml: true,
@@ -6,21 +6,22 @@ export default antfu({
   formatters: {
     css: true,
     html: true,
-    markdown: 'prettier',
+    markdown: "prettier",
   },
   rules: {
+    "jsonc/sort-keys": "off",
     // 'perfectionist/sort-imports': 'warn',
-    'perfectionist/sort-named-exports': 'warn',
-    'sort-imports': [
-      'error',
+    "perfectionist/sort-named-exports": "warn",
+    "sort-imports": [
+      "error",
       {
         allowSeparatedGroups: false,
         //   ignoreCase: false,
         ignoreCase: true,
         ignoreDeclarationSort: true,
         ignoreMemberSort: false,
-        memberSyntaxSortOrder: ['none', 'all', 'multiple', 'single'],
+        memberSyntaxSortOrder: ["none", "all", "multiple", "single"],
       },
     ],
   },
-})
+});
